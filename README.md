@@ -144,3 +144,4 @@ nexora-blogs/
 | `GITHUB_CLIENT_ID` | Optional | GitHub OAuth |
 | `GITHUB_CLIENT_SECRET` | Optional | GitHub OAuth |
 "# BlogVerse" 
+"# BlogVerse" 
